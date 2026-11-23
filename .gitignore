@@ -2,6 +2,9 @@ mingw64/
 .vscode/
 test/
 *.exe
+GEMINI.md
+*.zcodeignore
+.agents
 
 Data/
 论文/
