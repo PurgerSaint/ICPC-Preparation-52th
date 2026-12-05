@@ -5,6 +5,9 @@ test/
 GEMINI.md
 *.zcodeignore
 .agents
+.zcode/
+ccpcoj-client/
+Trainging and Contest/
 
 Data/
 论文/
